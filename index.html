@@ -134,7 +134,7 @@ function restoreWall(){
  };
  source.src=match[1];
 }
-restoreWall();
+setTimeout(restoreWall, 250);
 
 for(let i=0;i<46;i++){const e=document.createElement('i');e.className='mote';e.style.left=(Math.random()*100)+'%';e.style.top=(Math.random()*100)+'%';e.style.setProperty('--dur',(9+Math.random()*13)+'s');e.style.setProperty('--delay',(-Math.random()*20)+'s');e.style.setProperty('--dx',(-25+Math.random()*50)+'px');e.style.setProperty('--a',(.1+Math.random()*.35));dust.appendChild(e)}
 function audio(){if(!soundOn)return;try{actx??=new(window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume()}catch(e){}}
